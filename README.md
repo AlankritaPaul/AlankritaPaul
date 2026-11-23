@@ -17,13 +17,6 @@
 
 ---
 
-<!-- Developer Dialogue Card with Label and Color -->
-<p align="center">
-  <img src="quote-card.svg" alt="Developer Reality Check" width="800px" />
-</p>
-
----
-
 <!-- Live Running Code & Sliding Terminal Output Animation -->
 <p align="center">
   <img src="live-code.svg" alt="Live Running Python Code" width="800px" />
