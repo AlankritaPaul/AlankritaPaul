@@ -10,9 +10,9 @@
 
 ---
 
-<!-- Live Autoplaying Tic-Tac-Toe Game (Grand Board, Player Alpha vs Beta, Alternating Winners) -->
+<!-- GitHub Contribution Snake Animation -->
 <p align="center">
-  <img src="tic-tac-toe.svg" alt="Live Autoplaying Tic-Tac-Toe Game" width="800px" />
+  <img src="github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
 </p>
 
 ---

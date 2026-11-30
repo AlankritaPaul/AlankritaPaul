@@ -1,0 +1,41 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    # Run automatically every 24 hours at midnight UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Snake Animation
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            github-contribution-grid-snake.svg?color_snake=#FFDA63&color_dots=#380d1e,#7ee7c9,#34d399,#10b981,#00df89
+
+      - name: Ensure Burgundy Background
+        run: |
+          sed -i 's|</desc>|</desc><rect x="-16" y="-32" width="880" height="192" rx="14" fill="#2b0914" stroke="#4a1024" stroke-width="1.5"/>|g' github-contribution-grid-snake.svg
+
+      - name: Commit & Push Snake Changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-contribution-grid-snake.svg
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: update contribution snake animation [skip ci]"
+            git push origin main
+          fi
