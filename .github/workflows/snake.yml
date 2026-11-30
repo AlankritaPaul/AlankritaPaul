@@ -22,7 +22,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            github-contribution-grid-snake.svg?color_snake=#FFDA63&color_dots=#380d1e,#7ee7c9,#34d399,#10b981,#00df89
+            github-contribution-grid-snake.svg?color_snake=#FFDA63&color_dots=#161b22,#7ee7c9,#34d399,#10b981,#00df89
 
       - name: Ensure Creative S-Snake Header
         run: |
