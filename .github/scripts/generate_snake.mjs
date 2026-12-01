@@ -46,23 +46,24 @@ async function fetchLiveCellsFromHtml(user) {
 }
 
 async function getCells() {
-  if (githubToken) {
-    try {
-      console.log(`Fetching contributions via GitHub GraphQL API for ${username}...`);
-      const cells = await snk.getUserContribution({
-        platform: 'github',
-        username,
-        githubToken
-      });
-      if (Array.isArray(cells) && cells.length > 0) {
-        return cells;
-      }
-    } catch (err) {
-      console.warn('GraphQL fetch failed, falling back to public contributions page:', err.message);
+  try {
+    console.log(`Fetching live contributions from public GitHub page for ${username}...`);
+    const cells = await fetchLiveCellsFromHtml(username);
+    if (Array.isArray(cells) && cells.length > 0) {
+      return cells;
     }
+  } catch (err) {
+    console.warn('Public contributions page fetch failed, falling back to GraphQL API:', err.message);
   }
-  console.log(`Fetching live contributions from public GitHub page for ${username}...`);
-  return await fetchLiveCellsFromHtml(username);
+  if (githubToken) {
+    console.log(`Fetching contributions via GitHub GraphQL API for ${username}...`);
+    return await snk.getUserContribution({
+      platform: 'github',
+      username,
+      githubToken
+    });
+  }
+  throw new Error('Could not fetch GitHub contributions from public page or GraphQL API.');
 }
 
 // 1. Load live cells and build eating route

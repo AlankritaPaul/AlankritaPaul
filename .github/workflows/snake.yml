@@ -2,8 +2,8 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    # Run automatically every 6 hours so new contributions appear promptly
-    - cron: "0 */6 * * *"
+    # Run automatically every 2 hours (at :17 past the hour to avoid :00 queue spikes)
+    - cron: "17 */2 * * *"
   workflow_dispatch:
 
 jobs:
