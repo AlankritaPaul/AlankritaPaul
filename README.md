@@ -1,6 +1,6 @@
 <!-- Developer Header Banner -->
 <p align="center">
-  <img src="calligraphy-name.svg" alt="Alankrita - Pursuing AICS at IIT Patna" width="100%" />
+  <img src="calligraphy-name.svg" alt="Alankrita Paul - Public Speaker, Student at IIT PATNA, Aspiring Developer" width="100%" />
 </p>
 
 ---
