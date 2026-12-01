@@ -1,11 +1,6 @@
 <!-- Developer Header Banner -->
 <p align="center">
-  <img src="calligraphy-name.svg" alt="Alankrita Paul Developer Header" width="100%" />
-</p>
-
-<!-- Dynamic Animated Unique Taglines -->
-<p align="center">
-  <img src="animated-tagline.svg" alt="Animated Taglines" width="100%" />
+  <img src="calligraphy-name.svg" alt="Alankrita - Pursuing AICS at IIT Patna" width="100%" />
 </p>
 
 ---
