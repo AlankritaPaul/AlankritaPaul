@@ -427,11 +427,11 @@ const colorVars = `:root{--cb:${drawOptions.colorDotBorder};--cs:${drawOptions.c
 const allStyles = colorVars + elements.map(e => e.styles).flat().join('\n');
 
 const totalW = 1045;
-const totalH = 285;
-const startY = -85;
+const totalH = 292;
+const startY = -92;
 const startX = -18;
 
-const header = `<g transform="translate(2, -40)"><text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="600" fill="#7ee7c9" letter-spacing="0.4px">Contribution</text><g transform="translate(154, -22)"><path d="M 17.5,4.5 C 17.5,1.5 13,-0.5 8.5,0.5 C 3.5,1.5 1,5.5 1.8,9.5 C 2.5,13.5 7.5,15 12,17 C 16.5,19 17.5,23.5 14,26.5 C 10.5,29.5 3.5,28.5 1.5,25 C 0.8,23.8 2.2,22.8 3.5,23.8 C 5.2,25.5 9.5,26.5 12,24.8 C 14,23 13.5,20.2 10,18.2 C 6,16 0.5,14 0,9.2 C -0.5,4.5 2.5,0.2 9,-0.8 C 14.5,-1.6 20,1.2 20,4.8 Z" fill="#FFDA63"/><circle cx="16.8" cy="4" r="1.3" fill="#1b050d"/><circle cx="16.4" cy="3.6" r="0.4" fill="#ffffff"/></g><text x="177" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#00df89" letter-spacing="0.8px">NAKE</text><text x="263" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="600" fill="#7ee7c9" letter-spacing="0.4px">Graph</text></g>`;
+const header = `<g transform="translate(2, -41) scale(1.38)"><text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="600" fill="#7ee7c9" letter-spacing="0.4px">Contribution</text><g transform="translate(154, -22)"><path d="M 17.5,4.5 C 17.5,1.5 13,-0.5 8.5,0.5 C 3.5,1.5 1,5.5 1.8,9.5 C 2.5,13.5 7.5,15 12,17 C 16.5,19 17.5,23.5 14,26.5 C 10.5,29.5 3.5,28.5 1.5,25 C 0.8,23.8 2.2,22.8 3.5,23.8 C 5.2,25.5 9.5,26.5 12,24.8 C 14,23 13.5,20.2 10,18.2 C 6,16 0.5,14 0,9.2 C -0.5,4.5 2.5,0.2 9,-0.8 C 14.5,-1.6 20,1.2 20,4.8 Z" fill="#FFDA63"/><circle cx="16.8" cy="4" r="1.3" fill="#1b050d"/><circle cx="16.4" cy="3.6" r="0.4" fill="#ffffff"/></g><text x="177" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#00df89" letter-spacing="0.8px">NAKE</text><text x="263" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="600" fill="#7ee7c9" letter-spacing="0.4px">Graph</text></g>`;
 
 const finalSvg = `<svg viewBox="${startX} ${startY} ${totalW} ${totalH}" width="${totalW}" height="${totalH}" xmlns="http://www.w3.org/2000/svg"><desc>Generated with https://github.com/Platane/snk</desc>${header}<style>${minifyCss(allStyles)}</style>${elements
   .map(e => e.svgElements)
