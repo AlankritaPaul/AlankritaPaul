@@ -13,7 +13,7 @@
 ---
 
 <!-- Core Technologies in One Line (Squircle App Tiles) -->
-<h1 align="left">🛠️ <b>Core Technologies</b></h1>
+<h1 align="left">🛠️ Core Technologies</h1>
 
 <p align="left">
   <img src="tech-stack.svg" alt="Technologies and Tools" width="100%" />
